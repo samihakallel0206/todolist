@@ -21,3 +21,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Documentation files (keep README.md)
+EXTENSION_GUIDE.md
+QUICK_START.md
+

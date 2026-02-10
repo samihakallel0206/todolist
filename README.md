@@ -1,70 +1,199 @@
-# Getting Started with Create React App
+# 📝 ToDo List App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, clean, and responsive todo list application built with **React** and **Bootstrap**. Available as both a web app and a browser extension!
 
-## Available Scripts
+![React](https://img.shields.io/badge/React-19.0.0-61DAFB?logo=react)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?logo=bootstrap)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-In the project directory, you can run:
+## ✨ Features
+
+- ✅ **Add Tasks** - Create new tasks with title and description
+- ✏️ **Edit Tasks** - Update existing tasks with a cancel option
+- 🗑️ **Delete Tasks** - Remove tasks with confirmation dialog
+- ✔️ **Toggle Status** - Mark tasks as done or undone
+- 🔍 **Filter Tasks** - View All, Done, or Pending tasks
+- 💾 **Persistent Storage** - Tasks saved to localStorage automatically
+- 🎨 **Modern UI** - Clean, responsive design with smooth animations
+- ♿ **Accessible** - Keyboard navigation and ARIA attributes
+- � **Browser Extension** - Use as a Chrome/Edge extension
+
+## � Quick Start
+
+### **Web App**
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/yourusername/todolist.git
+   cd todolist
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+
+   ```bash
+   npm start
+   ```
+
+4. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+### **Browser Extension**
+
+1. **Build the app**
+
+   ```bash
+   npm run build
+   ```
+
+2. **Install in Chrome/Edge**
+   - Open `chrome://extensions/` (or `edge://extensions/`)
+   - Enable "Developer mode"
+   - Click "Load unpacked"
+   - Select the `build/` folder
+
+3. **Use the extension**
+   - Click the ToDo List icon in your browser toolbar
+   - Your tasks are saved automatically!
+
+## �️ Technologies Used
+
+- **React 19** - UI library with hooks
+- **React Bootstrap** - UI components
+- **UUID** - Unique ID generation
+- **LocalStorage API** - Data persistence
+- **CSS3** - Custom styling with design tokens
+
+## �📖 Usage
+
+### Adding a Task
+
+1. Enter a task title (required)
+2. Add an optional description
+3. Click the **Add** button
+
+### Editing a Task
+
+1. Click on a task to expand it
+2. Click the **Edit** button
+3. Modify the title or description
+4. Click **Update** to save or **Cancel** to discard changes
+
+### Deleting a Task
+
+1. Click on a task to expand it
+2. Click the **Delete** button
+3. Confirm the deletion in the dialog
+
+### Filtering Tasks
+
+- Click **All** to view all tasks
+- Click **Done** to view completed tasks
+- Click **To do** to view pending tasks
+
+## 🏗️ Project Structure
+
+```
+todolist/
+├── public/
+│   ├── index.html
+│   └── manifest.json        # Browser extension config
+├── src/
+│   ├── components/
+│   │   ├── TaskForm.jsx     # Form for adding/editing tasks
+│   │   ├── TaskItem.jsx     # Individual task component
+│   │   └── TaskList.jsx     # List container with filters
+│   ├── App.js               # Main application component
+│   ├── App.css              # Application styles
+│   └── index.js             # Application entry point
+├── package.json
+└── README.md
+```
+
+## 🎨 Design System
+
+The app uses a modern design system with CSS custom properties:
+
+- **Colors**: Teal accent (#0d9488) with neutral grays
+- **Typography**: Plus Jakarta Sans font family
+- **Spacing**: Consistent padding and margins
+- **Shadows**: Subtle elevation for depth
+- **Animations**: Smooth transitions and hover effects
+
+## 🧪 Available Scripts
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Runs the app in development mode at [http://localhost:3000](http://localhost:3000)
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Launches the test runner in interactive watch mode
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Builds the app for production to the `build/` folder. Use this to create the browser extension.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🔧 Configuration
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### LocalStorage
 
-### `npm run eject`
+Tasks are automatically saved to browser localStorage under the key `"tasks"`. Clear your browser's localStorage to reset the app.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Customization
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Modify CSS custom properties in `App.css` to customize the design:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```css
+:root {
+  --accent: #0d9488; /* Primary color */
+  --bg-page: #f0f4f8; /* Page background */
+  --text-primary: #1e293b; /* Main text color */
+  /* ... more variables */
+}
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🌟 Browser Extension Features
 
-## Learn More
+When installed as a browser extension:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- 🚀 **Instant Access** - Click the toolbar icon
+- 📴 **Works Offline** - No internet required
+- 🔒 **Privacy First** - All data stored locally
+- ⚡ **Lightweight** - Fast and efficient
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🤝 Contributing
 
-### Code Splitting
+Contributions are welcome! Please follow these steps:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-### Analyzing the Bundle Size
+## 📝 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+This project is licensed under the MIT License.
 
-### Making a Progressive Web App
+## 👨‍💻 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+**Your Name**
 
-### Advanced Configuration
+- GitHub: [@yourusername](https://github.com/yourusername)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🙏 Acknowledgments
 
-### Deployment
+- Design inspiration from modern todo apps
+- Icons and components from React Bootstrap
+- Color palette inspired by Tailwind CSS
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Made with ❤️ using React**
