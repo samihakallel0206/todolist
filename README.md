@@ -6,12 +6,6 @@ A modern, clean, and responsive todo list application built with **React** and *
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?logo=bootstrap)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-## 📸 Preview
-
-![ToDo List App Screenshot](./screenshot.png)
-
-> **Note:** Take a screenshot of your app and save it as `screenshot.png` in the root folder to display it here.
-
 ## ✨ Features
 
 - ✅ **Add Tasks** - Create new tasks with title and description
@@ -58,13 +52,7 @@ A modern, clean, and responsive todo list application built with **React** and *
    npm run build
    ```
 
-2. **Install in Chrome/Edge**
-   - Open `chrome://extensions/` (or `edge://extensions/`)
-   - Enable "Developer mode"
-   - Click "Load unpacked"
-   - Select the `build/` folder
-
-3. **Use the extension**
+2. **Use the extension**
    - Click the ToDo List icon in your browser toolbar
    - Your tasks are saved automatically!
 
@@ -186,7 +174,7 @@ Contributions are welcome! Please follow these steps:
 
 ## 📝 License
 
-This project is licensed under the MIT License.
+see the [LICENSE](LICENSE) file for details.
 
 ## 👨‍💻 Author
 
