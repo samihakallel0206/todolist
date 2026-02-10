@@ -6,6 +6,12 @@ A modern, clean, and responsive todo list application built with **React** and *
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?logo=bootstrap)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+## 📸 Preview
+
+![ToDo List App Screenshot](./screenshot.png)
+
+> **Note:** Take a screenshot of your app and save it as `screenshot.png` in the root folder to display it here.
+
 ## ✨ Features
 
 - ✅ **Add Tasks** - Create new tasks with title and description
@@ -25,7 +31,7 @@ A modern, clean, and responsive todo list application built with **React** and *
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/yourusername/todolist.git
+   git clone https://github.com/samihakallel0206/todolist.git
    cd todolist
    ```
 
@@ -184,9 +190,9 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Samiha Kallel**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@samihakallel0206](https://github.com/samihakallel0206)
 
 ## 🙏 Acknowledgments
 

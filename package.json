@@ -1,6 +1,20 @@
 {
   "name": "todolist",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "A modern, clean todo list application built with React. Available as both a web app and browser extension.",
+  "author": "Samiha Kallel <https://github.com/samihakallel0206>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/samihakallel0206/todolist.git"
+  },
+  "keywords": [
+    "todo",
+    "todolist",
+    "react",
+    "browser-extension",
+    "task-manager",
+    "productivity"
+  ],
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.0",
